@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Draw & Guess</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+
+<h2>🎮 Draw & Guess Family</h2>
+
+<input id="name" placeholder="Nama kamu">
+<button onclick="join()">Join</button>
+<button onclick="start()">Start</button>
+
+<h3 id="status"></h3>
+<h2 id="timer">30</h2>
+
+<canvas id="canvas" width="400" height="300"></canvas>
+
+<div id="wordInput" style="display:none;">
+  <input id="wordBox" placeholder="Tulis kata...">
+  <button onclick="sendWord()">OK</button>
+</div>
+
+<br>
+<input id="guess" placeholder="Tebakan...">
+<button onclick="sendGuess()">Kirim</button>
+
+<div id="chat"></div>
+<div id="players"></div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
